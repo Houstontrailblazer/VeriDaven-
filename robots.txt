@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# After you connect a domain, uncomment and edit the line below:
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
